@@ -1,0 +1,1 @@
+We can use dependent groups in order to isolate causal variables as a kind of before and after picture pre and post the applied scenario, since the before picture is the control state.
